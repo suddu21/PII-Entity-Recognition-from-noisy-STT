@@ -1,0 +1,16 @@
+Per-entity metrics:
+CITY            P=0.993 R=1.000 F1=0.997
+CREDIT_CARD     P=1.000 R=1.000 F1=1.000
+DATE            P=1.000 R=1.000 F1=1.000
+EMAIL           P=1.000 R=1.000 F1=1.000
+PERSON_NAME     P=0.991 R=0.991 F1=0.991
+PHONE           P=1.000 R=1.000 F1=1.000
+
+Macro-F1: 0.998
+
+PII-only metrics: P=0.999 R=0.999 F1=0.999
+Non-PII metrics: P=0.993 R=1.000 F1=0.997
+
+Latency over 50 runs (batch_size=1):
+  p50: 11.77 ms
+  p95: 14.11 ms
