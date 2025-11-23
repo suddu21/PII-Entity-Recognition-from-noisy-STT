@@ -2,6 +2,9 @@
 
 This repo is a skeleton for a token-level NER model that tags PII in STT-style transcripts.
 
+## Model link
+https://drive.google.com/file/d/1DN2pSCldIXuOGBn-u6okKBzBQRt4lOei/view?usp=sharing
+
 ## Setup
 
 ```bash
